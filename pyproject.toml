@@ -1,0 +1,23 @@
+[project]
+name = "backend-test-case"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "kristinabykova",email = "kristina.bykova.03@list.ru"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "psycopg[binary] (>=3.3.9,<4.0.0)",
+    "django (>=5.2,<6.0)",
+    "djangorestframework (>=3.16,<3.17)",
+    "django-model-utils (>=5.0.0,<6.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
